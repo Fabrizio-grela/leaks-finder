@@ -1,0 +1,7 @@
+.venv/
+dist/
+build/
+*.spec
+__pycache__/
+reporte_leaks.log
+test_leaks.txt
